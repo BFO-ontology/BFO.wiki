@@ -6,12 +6,12 @@ Subject: checked in progress
 To: Ron Rudnicki <rudnicki@cubrc.org>, Stefan Schulz <steschu@gmail.com>, Chris Mungall <cjmungall@lbl.gov>, David Sutherland <djs93@gen.cam.ac.uk>
 
 
-https://bfo.googlecode.com/svn/trunk/src/ontology/owl-ruttenberg/exploratory/temporalized-relations.owl
-https://bfo.googlecode.com/svn/trunk/src/ontology/owl-ruttenberg/exploratory/organism-temporal-test.owl
+https://raw.githubusercontent.com/BFO-ontology/BFO/master/src/ontology/owl-ruttenberg/exploratory/temporalized-relations.owl
+https://raw.githubusercontent.com/BFO-ontology/BFO/master/src/ontology/owl-ruttenberg/exploratory/organism-temporal-test.owl
 <- load this one
 
 Source:
-https://bfo.googlecode.com/svn/trunk/src/ontology/owl-ruttenberg/exploratory/temporalized-relations.owl
+https://raw.githubusercontent.com/BFO-ontology/BFO/master/src/ontology/owl-ruttenberg/exploratory/temporalized-relations.owl
 
 The key inference is
 
