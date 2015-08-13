@@ -1,4 +1,4 @@
-# Alan's notes
+### Alan's notes
 
 Alan's opinion only:
 
@@ -12,21 +12,22 @@ Alan's opinion only:
    - bounds
   - Distinguish type level versus instance level relations
   - Based on OWL 2/CL
-  - [Determinable and determinate qualities](Bfo2DeterminableDeterminate)
-  - [Temporal derivative](Bfo2DeterminableDeterminate)
-  - [Quantities](Bfo2DeterminableDeterminate)
-  - [Extended and instantaneous determinate quality instances](Bfo2DeterminableDeterminate)
+  - [Determinable and determinate qualities](https://github.com/BFO-ontology/BFO/wiki/BFO2-Determinable-Determinate)
+  - [Temporal derivative](https://github.com/BFO-ontology/BFO/wiki/BFO2-Determinable-Determinate)
+  - [Quantities](https://github.com/BFO-ontology/BFO/wiki/BFO2-Determinable-Determinate)
+  - [Extended and instantaneous determinate quality instances](https://github.com/BFO-ontology/BFO/wiki/BFO2-Determinable-Determinate)
   - Physical fields, that depend but don't necessarily inhere in anything
   - Body of energy (dual with mass)
   - Candidates for dropping
    - Subclasses of spatial region
-   - [- Process (rename !ProcessualEntity->Process).
-   - !ProcessualContext
+   - [Proper parthood](https://github.com/BFO-ontology/BFO/wiki/Proper-parthood)
+   - Process (rename ProcessualEntity->Process)
+   - ProcessualContext
   - Candidates for reorganization
    - Disposition super function, role. Disposition syn: Capability?
    - Object aggregate, fiat object part as defined classes defined with new relations.
    - Consider reorganizing dependent/independent split because "dependent" currently doesn't cover all cases of  dependence.
   - Rewrite documentation to be usable, correct errors
    - Clarify sites as immaterial continuants. Explain parts, region relations
-   - Include more [Bfo2Citations citations](Proper_parthood].) to papers that discuss various elements of the theory behind certain entities.
+   - Include more [citations](https://github.com/BFO-ontology/BFO/wiki/BFO2-Citations) to papers that discuss various elements of the theory behind certain entities.
  
