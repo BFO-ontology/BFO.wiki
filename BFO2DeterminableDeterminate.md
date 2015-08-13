@@ -18,7 +18,7 @@ In the sense in which one physiology variable influences another, 'physiology va
 
 Extended Determinable Quality Instance Course =def. the process which corresponds to the projection of an extended determinable quality instance onto time
 
-/[think of integrals in the differential calculus, perhaps/] /[and compare: the course of a disease/]
+[think of integrals in the differential calculus, perhaps] [and compare: the course of a disease]
 
 In the sense in which asserts PhysiologyProcess has PhysiologyVariable
 'Physiology variable' means 'determinable quality type'
