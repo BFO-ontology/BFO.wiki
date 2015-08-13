@@ -1,4 +1,4 @@
-http://code.google.com/p/bfo/issues/detail?id=22 
+https://github.com/BFO-ontology/BFO/issues/22 
 
 Here are my comments on the FOL rendering of BFO. 
 
