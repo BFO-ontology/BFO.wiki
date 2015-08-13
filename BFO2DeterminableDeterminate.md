@@ -10,15 +10,15 @@ Quality Dimension = the space formed by all determinate types of a given determi
 
 Quantity = subclass of Quality (a quality that can be measured) (in all senses of 'quality' here defined)
 
-Instantaneous Determinable Quality Instance, this color of this petal here now, this instantaneous speed, this instantaneous temperature [[These|are, believe it or not, instantaneous continuants]]
+Instantaneous Determinable Quality Instance, this color of this petal here now, this instantaneous speed, this instantaneous temperature (These are, believe it or not, instantaneous continuants)
 
-Extended Determinable Quality Instance, my temperature (T(BS), the temperature I have, over my life time, which cycles through different temperature determinates as my temperature (T(BS)) changes; the speed of this ball as it moves through the air, reducing to zero as it reaches its highest point, and then accelerating until it reaches the ground]
+Extended Determinable Quality Instance, my temperature (T(BS), the temperature I have, over my life time, which cycles through different temperature determinates as my temperature (T(BS)) changes; the speed of this ball as it moves through the air, reducing to zero as it reaches its highest point, and then accelerating until it reaches the ground)
 
 In the sense in which one physiology variable influences another, 'physiology variable' means 'extended determinable quality instance'
 
 Extended Determinable Quality Instance Course =def. the process which corresponds to the projection of an extended determinable quality instance onto time
 
-[of integrals in the differential calculus, perhaps](think) [compare: the course of a disease](and)
+/[think of integrals in the differential calculus, perhaps/] /[and compare: the course of a disease/]
 
 In the sense in which asserts PhysiologyProcess has PhysiologyVariable
 'Physiology variable' means 'determinable quality type'
