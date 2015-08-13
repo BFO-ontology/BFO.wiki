@@ -1,10 +1,10 @@
 ### Scattered versus connected
 
-spatiotemporal region generalizes BFO 1.O by allowing both connected and non-connected spatiotemporal regions
+spatiotemporal region generalizes BFO 1.0 by allowing both connected and non-connected spatiotemporal regions
 
 similarly for temporal and spatial region
  
-See http://code.google.com/p/bfo/issues/detail?id=44
+See https://github.com/BFO-ontology/BFO/issues/44
 
 ### Reciprocal dependence
 
@@ -28,4 +28,4 @@ BFO 1. distinguished between parthood among continuants and occurrents by means 
 
 part_of is no longer in BFO2,  rather we have continuant_part_of, occurrent_part_of, and temporal_part_of (the last is a child of occurrent_part_of)
 
-See http://code.google.com/p/bfo/issues/detail?id=46
+See https://github.com/BFO-ontology/BFO/issues/46
