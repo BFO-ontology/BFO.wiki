@@ -1,4 +1,4 @@
-part of [Three_threads_about_temporal_issues]
+part of [Three threads about temporal issues](https://github.com/BFO-ontology/BFO/wiki/Three_threads_about_temporal_issues)
 
 ## Who's on first
 
