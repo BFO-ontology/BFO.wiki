@@ -1,4 +1,6 @@
-part of [## a prototype
+part of [Three threads about temporal issues](https://github.com/BFO-ontology/BFO/wiki/Temporal-issues)
+
+### a prototype
 
 From: Alan Ruttenberg <alanruttenberg@gmail.com>
 Date: Tue, Feb 7, 2012 at 2:26 AM
