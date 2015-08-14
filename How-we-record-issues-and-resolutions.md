@@ -1,8 +1,8 @@
-# About this page
+## About this page
 
 The proposal on this page was put up for vote in [an email](https://groups.google.com/forum/#!topic/bfo-devel/DoDg9N4Tn6w) to the mailing list. As of May 7, all speaking voted to approve, and so this policy is now active. Please do not change the text below, other than to add to the Comments section. 
 
-# Background
+## Background
 
 On April 30, 2012, Alan Ruttenberg sent the following [message](https://groups.google.com/forum/?fromgroups#!topic/bfo-devel/DoDg9N4Tn6w):
 
@@ -12,9 +12,9 @@ If you plan to be active in further development of BFO2, please respond, by Mond
 
 At that point, if there are only messages in support, and none dissenting, this will be considered policy. If there is a mixture of support/dissent I will send out a doodle poll to have a teleconference to discuss the differences of opinion.  
 
-# Approved
+## Approved
 
-We use the issue tracker on the BFO google code project (http://code.google.com/p/bfo/issues)  to track all issues, which would be marked to indicate they are in one of four categories: 
+We use the issue tracker on the BFO google code project (https://github.com/BFO-ontology/BFO/issues)  to track all issues, which would be marked to indicate they are in one of four categories: 
 
 Reference issues: Issues in either design choices made in the document, including omissions, or more mundane errors of fact, exposition, grammar, or concerns thereof, in the document. 
 
@@ -37,13 +37,13 @@ Proposals for resolution of an issue will be recorded as a comment on the issue,
 
 During this phase of development we will direct transactions to bfo-devel@googlegroups.com. Once this phase of development is complete, we will once again have issue transactions directed to the larger bfo-discuss@googlegroups.com
 
-# Comments
+## Comments
 
 Please record any comments on the above here, and indicate who you are. Anonymous comments will be removed. If you don't have permission to edit this page, send you comment to bfo-devel@googlegroups.com and they will be added here.
 
 Melanie Courtot raises the issue of whether having all the issues for the different aspects on the same issue tracker will be confusing for users, and whether those interested in only one aspect will be annoyed by receiving issue notifications from all efforts. Alan responds that there are some PROs: Easy to see all issues about BFO, easier to manage one issue list, and some possible mitigation strategies: e.g. showing how to set up gmail filter to see only, e.g. BFO OWL issue notifications. However he doesn't feel too strongly about this one way or the other. Alan will raise issue on Monday in summary of vote, probe for whether Melanie has further thoughts and whether there are others who think this is worth discussing further, and decide from there what to do.
 
-# Record of votes
+## Record of votes
 
 The below records votes received before May 7 
 
