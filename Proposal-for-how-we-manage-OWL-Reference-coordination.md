@@ -1,12 +1,12 @@
 **The principles enumerated in this document were approved by all attending the OWL group meeting on May 4. As such, please do not edit the Introduction or Principles. Instead add any comments to the Comments section**
 
-# Introduction
+## Introduction
 
-The BFO2 reference is in draft form and is expected to change. The scope of these changes can not yet be forseen. Some issues are, for example, inadequate axiomitization, either by omission, or by them being expressed only informally, and legitimate arguments about ontology content. Examples of the latter are concerns over the use of the s-depends relationship and of process profiles. Example omissions are energy, fields, dependency equations that go beyond one-sided and reciprocal.
+The BFO2 reference is in draft form and is expected to change. The scope of these changes can not yet be foreseen. Some issues are, for example, inadequate axiomitization, either by omission, or by them being expressed only informally, and legitimate arguments about ontology content. Examples of the latter are concerns over the use of the s-depends relationship and of process profiles. Example omissions are energy, fields, dependency equations that go beyond one-sided and reciprocal.
 
-At the same time, OWL does not have the ability to compute the same entailments as a FOL expression of OWL, and the translation of FOL axioms can require nontrivial transformations. Because of this, ensuring that the reformulation is in sync with the reference document.
+At the same time, OWL does not have the ability to compute the same entailment as a FOL expression of OWL, and the translation of FOL axioms can require nontrivial transformations. Because of this, ensuring that the reformulation is in sync with the reference document.
 
-# Principles
+## Principles
 
 A number of principles should guide our work
 
@@ -16,15 +16,15 @@ A number of principles should guide our work
 
  - Principle 3: An ethic of trying to achieve consensus on decisions, and where this is not possible, an attempt to find acceptable mitigating actions.  For example, where there are disagreements on the acceptability of items from the current BFO2 reference, a reasonable option is to keep consensus elements in one OWL file, non-consensus items in another, and provide users two documented version, one which imports the contentious assertions, one which does not.
 
- - Principle 4: Responsiveness to clients of BFO2 OWL. For example it has been sometimes requested that subsets of BFO2 be released for specific purposes, for instance to reduce complexity to domain specific curators. http://obofoundry.org/id_policy.shtml outlines a way to publish these multiple versions in an organized way, and existing scripts are able to subset effectively.
+ - Principle 4: Responsiveness to clients of BFO2 OWL. For example it has been sometimes requested that subsets of BFO2 be released for specific purposes, for instance to reduce complexity to domain specific curators. http://obofoundry.github.io/id-policy.html outlines a way to publish these multiple versions in an organized way, and existing scripts are able to subset effectively.
 
- - Principle 5: Maximal use of reasoning to ensure quality/correctness. It is easy to make mistakes when ontologies have no automated procedure to test them. By adding as many constraining axioms which correspond to textual descriptions in BFO2 Reference, we have he best change of finding conceptual errors. We will aim to make clear the relation between the FOL and the OWL, indepedendently of the reference. We will examine the reference with a mind to ensuring axioms that are not so labeled are marked explicitly as axioms.
+ - Principle 5: Maximal use of reasoning to ensure quality/correctness. It is easy to make mistakes when ontologies have no automated procedure to test them. By adding as many constraining axioms which correspond to textual descriptions in BFO2 Reference, we have he best change of finding conceptual errors. We will aim to make clear the relation between the FOL and the OWL, independently of the reference. We will examine the reference with a mind to ensuring axioms that are not so labeled are marked explicitly as axioms.
 
  - Principle 6: Careful attention to explicit representation, with the OWL file, of attribution of current contributors, past contributors, of document status wrt to the reference, descriptions, in variant versions, of how and why the contents was chosen.
  
-# Comments
+## Comments
 
-# Authors
+### Authors
 
 Alan Ruttenberg
 
