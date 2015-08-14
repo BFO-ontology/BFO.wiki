@@ -1,6 +1,6 @@
-part of [Three_threads_about_temporal_issues]
+part of [Three threads about temporal issues](https://github.com/BFO-ontology/BFO/wiki/Three_threads_about_temporal_issues)
 
-## Subject: the right way to do stages
+### Subject: the right way to do stages
 
 ------------------------
 
