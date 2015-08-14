@@ -1,8 +1,8 @@
-# Current issue
+## Current issue
 
 When a group of people met to discuss BFO2 in december 2012, it was proposed (and IIRC accepted) that we use proper parthood as our parthood primitive, with the rationale being that this is what most people meant, and that reflexive parthood, while making *some* axioms simpler, in general led to query results that were unintuitive and undesired by users. Therefore I don't subscribe to my previous comments, below, anymore. However I don't think it is beneficial to include both proper and improper parthood in BFO, for reasons of simplicity.
 
-# Previous Conversation
+## Previous Conversation
 
 Alan wants to deprecate this. What's the justification?
 
