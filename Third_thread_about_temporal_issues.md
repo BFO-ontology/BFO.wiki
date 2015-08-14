@@ -23,7 +23,7 @@ subclassOf
 
 has part moth wing at some time
 
-https://dl.dropbox.com/u/4905123/temporal-prototype-inference.png
+![Explanation for 'Poplar Hawk-moth that has reached adulthood']( https://dl.dropbox.com/u/4905123/temporal-prototype-inference.png)
 
 To do:
 
@@ -483,7 +483,7 @@ The other versions of what happens is that they either make ontologies that don'
 We certainly can not. Which is why we can't a) make professor mean human when he is a professor, and b) make professor subclassOf human in OWL. If we do, then we will get the undesired inference. 
 
 Now we could choose, given the choices, that we will have b) but not a). But then we will not be able to make any statements about that human when he is professor. Unfortunately, this is exactly what people are asking to do. e.g. being able to make assertions that are true of organisms only when they are eggs, like what parts they have when the organisms are in that stage.
-[when in caterpillar stage](Three_threads_about_temporal_issues]) temporally quantifies over the temporal region the stage occupies. At no time in that temporal region does the organism have a yolk as part. i.e. caterpillars don't have yolks as part at any time (that they are caterpillars). 
+When in caterpillar stage, temporally quantifies over the temporal region the stage occupies. At no time in that temporal region does the organism have a yolk as part. i.e. caterpillars don't have yolks as part at any time (that they are caterpillars). 
 
 
 ----------
