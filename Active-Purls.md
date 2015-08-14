@@ -1,8 +1,8 @@
-# list of purls for bfo2
+**list of purls for bfo2**
 
-# The PURLs
+## The PURLs
 
- == Reference PURLs ==
+### Reference PURLs
   - http://purl.obolibrary.org/obo/bfo - The google code home page
   - http://purl.obolibrary.org/obo/bfo/dev/bfo.owl - BFO2 development version
   - http://purl.obolibrary.org/obo/bfo/wiki  - This wiki
@@ -12,7 +12,7 @@
   - http://purl.obolibrary.org/obo/bfo/Reference - The reference document
   - http://purl.obolibrary.org/obo/bfo.owl - The latest released version
 
- == Dated PURLs == 
+### Dated PURLs
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/Reference
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/ReleaseNotes
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/bfo.owl
