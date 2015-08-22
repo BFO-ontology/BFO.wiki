@@ -3,7 +3,7 @@
 ## The PURLs
 
 ### Reference PURLs
-  - http://purl.obolibrary.org/obo/bfo - The google code home page
+  - http://purl.obolibrary.org/obo/bfo - The BFO Github home page
   - http://purl.obolibrary.org/obo/bfo/dev/bfo.owl - BFO2 development version
   - http://purl.obolibrary.org/obo/bfo/wiki  - This wiki
   - http://purl.obolibrary.org/obo/bfo/repository - The google code subversion repository
