@@ -16,6 +16,7 @@
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/Reference
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/ReleaseNotes
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/bfo.owl
+  - http://purl.obolibrary.org/obo/bfo/2014-05-03/bfo.owl
 
 ## ALL PURLS
 	id: /obo/bfo/2010-05-25/
