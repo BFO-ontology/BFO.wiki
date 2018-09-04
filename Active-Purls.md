@@ -6,17 +6,19 @@
   - http://purl.obolibrary.org/obo/bfo - The BFO Github home page
   - http://purl.obolibrary.org/obo/bfo/dev/bfo.owl - BFO2 development version
   - http://purl.obolibrary.org/obo/bfo/wiki  - This wiki
-  - http://purl.obolibrary.org/obo/bfo/repository - The google code subversion repository
+  - http://purl.obolibrary.org/obo/bfo/repository - The BFO code subversion repository
   - http://purl.obolibrary.org/obo/bfo/browse - View ontology on the Ontobee website
   - http://purl.obolibrary.org/obo/bfo/tracker - Goes to the issues list
   - http://purl.obolibrary.org/obo/bfo/Reference - The reference document
   - http://purl.obolibrary.org/obo/bfo.owl - The latest released version
 
-### Dated PURLs
+### Dated/Versioned PURLs
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/Reference
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/ReleaseNotes
   - http://purl.obolibrary.org/obo/bfo/2012-07-20/bfo.owl
   - http://purl.obolibrary.org/obo/bfo/2014-05-03/bfo.owl
+  - http://purl.obolibrary.org/obo/bfo/2014-05-03/classes-only.owl - BFO classes only of 2014-05-03 version
+  - http://purl.obolibrary.org/obo/bfo/2.0/bfo.owl - BFO 2.0 classes only (released on Aug 5, 2015)
 
 ## ALL PURLS
 	id: /obo/bfo/2010-05-25/
@@ -103,10 +105,10 @@
 	type: 302
 	target: https://github.com/BFO-ontology/BFO/raw/releases/owl-ruttenberg-2010-05-25/ruttenberg-bfo2.owl
 
-	id: /obo/bfo/2012-11-15-bugfix/bfo.owl
+	<!-- id: /obo/bfo/2012-11-15-bugfix/bfo.owl
 	type: 302
 	target: http://bfo.googlecode.com/svn/releases/2012-11-15-bugfix/owl-group/bfo.owl
-	<b>NOTES:</b> may consider to delete there is PURL ID:/obo/bfo/2012-11-15/bfo.owl redirect to same file
+	<b>NOTES:</b> may consider to delete there is PURL ID:/obo/bfo/2012-11-15/bfo.owl redirect to same file -->
 
 	id: /obo/bfo/2012-11-15/bfo.owl
 	type: 302
