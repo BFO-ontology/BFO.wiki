@@ -95,7 +95,7 @@
 	id: /obo/bfo/draft/reference
 	type: 302
 	target: http://bfo.googlecode.com/svn/trunk/docs/bfo2-reference/BFO2-Reference.docx
-	<b>NOTES:</b> may consider to delete since there is a PURL for development version of reference document
+	NOTES: may consider to delete since there is a PURL for development version of reference document
 
 	id: /obo/bfo/editor/reference
 	type: 302
@@ -105,10 +105,10 @@
 	type: 302
 	target: https://github.com/BFO-ontology/BFO/raw/releases/owl-ruttenberg-2010-05-25/ruttenberg-bfo2.owl
 
-	<!-- id: /obo/bfo/2012-11-15-bugfix/bfo.owl
+	id: /obo/bfo/2012-11-15-bugfix/bfo.owl
 	type: 302
 	target: http://bfo.googlecode.com/svn/releases/2012-11-15-bugfix/owl-group/bfo.owl
-	<b>NOTES:</b> may consider to delete there is PURL ID:/obo/bfo/2012-11-15/bfo.owl redirect to same file -->
+	NOTES: may consider to delete there is PURL ID:/obo/bfo/2012-11-15/bfo.owl redirect to same file
 
 	id: /obo/bfo/2012-11-15/bfo.owl
 	type: 302
@@ -125,7 +125,6 @@
 	id: /obo/bfo.owl
 	type: 302
 	target: https://github.com/BFO-ontology/BFO/raw/master/releases/2.0/bfo.owl
-
 
 	id: /obo/bfo/classes-only.owl
 	type: 302
